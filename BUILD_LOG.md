@@ -2,7 +2,7 @@
 
 ## Day 1 — 2026-12-16
 
-**Hours worked:** [3hrs]
+**Hours worked:** 3hrs
 
 **Shipped today:**
 - Set up the Next.js application using TypeScript and Tailwind CSS.
